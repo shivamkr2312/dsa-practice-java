@@ -11,6 +11,13 @@ This is an AI-assisted learning collection. Each solution is intended for review
 | 001 | Minimum and Maximum in an Array | Easy | [Code](01-arrays/MinMax.java) | [Explanation](01-arrays/MinMax.md) |
 | 002 | Reverse an Array | Easy | [Code](01-arrays/ReverseArray.java) | [Explanation](01-arrays/ReverseArray.md) |
 
+## Day 02 — Array Search and Prefix Sums (2026-12-26)
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 003 | Linear Search (First Matching Index) | Easy | [Code](01-arrays/LinearSearch.java) | [Explanation](01-arrays/LinearSearch.md) |
+| 004 | Prefix Sum for Range Queries | Easy | [Code](01-arrays/PrefixSum.java) | [Explanation](01-arrays/PrefixSum.md) |
+
 ## Running a solution
 
 Open a terminal in the corresponding problem folder. Compile the Java file with `javac` and run the class with `java -ea` to enable assertions.
