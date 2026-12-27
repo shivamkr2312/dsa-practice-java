@@ -2,7 +2,7 @@
 
 A topic-wise collection of data structures and algorithms practice, starting with array traversal and growing toward advanced patterns. All implementations use Java.
 
-This is an AI-assisted learning collection. Each solution is intended for review, practice and discussion; independently solved submissions can be identified separately.
+Each solution is intended for review, practice and discussion, with explanations and tests to support learning.
 
 ## Day 01 — Foundations (2026-12-25)
 
