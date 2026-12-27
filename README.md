@@ -18,6 +18,13 @@ This is an AI-assisted learning collection. Each solution is intended for review
 | 003 | Linear Search (First Matching Index) | Easy | [Code](01-arrays/LinearSearch.java) | [Explanation](01-arrays/LinearSearch.md) |
 | 004 | Prefix Sum for Range Queries | Easy | [Code](01-arrays/PrefixSum.java) | [Explanation](01-arrays/PrefixSum.md) |
 
+## Day 03 — Binary Search and Duplicates (2026-12-27)
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 005 | Binary Search in a Sorted Array | Easy | [Code](02-searching/BinarySearch.java) | [Explanation](02-searching/BinarySearch.md) |
+| 006 | First Occurrence in a Sorted Array | Easy | [Code](02-searching/FirstOccurrence.java) | [Explanation](02-searching/FirstOccurrence.md) |
+
 ## Running a solution
 
 Open a terminal in the corresponding problem folder. Compile the Java file with `javac` and run the class with `java -ea` to enable assertions.
