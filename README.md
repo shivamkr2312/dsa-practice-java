@@ -25,6 +25,13 @@ Each solution is intended for review, practice and discussion, with explanations
 | 005 | Binary Search in a Sorted Array | Easy | [Code](02-searching/BinarySearch.java) | [Explanation](02-searching/BinarySearch.md) |
 | 006 | First Occurrence in a Sorted Array | Easy | [Code](02-searching/FirstOccurrence.java) | [Explanation](02-searching/FirstOccurrence.md) |
 
+## Day 04 — Two Pointers (2026-12-28)
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 007 | Pair Sum in a Sorted Array | Easy | [Code](03-two-pointers/SortedPairSum.java) | [Explanation](03-two-pointers/SortedPairSum.md) |
+| 008 | Remove Duplicates from a Sorted Array | Easy | [Code](03-two-pointers/RemoveDuplicates.java) | [Explanation](03-two-pointers/RemoveDuplicates.md) |
+
 ## Running a solution
 
 Open a terminal in the corresponding problem folder. Compile the Java file with `javac` and run the class with `java -ea` to enable assertions.
