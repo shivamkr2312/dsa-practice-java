@@ -32,6 +32,13 @@ Each solution is intended for review, practice and discussion, with explanations
 | 007 | Pair Sum in a Sorted Array | Easy | [Code](03-two-pointers/SortedPairSum.java) | [Explanation](03-two-pointers/SortedPairSum.md) |
 | 008 | Remove Duplicates from a Sorted Array | Easy | [Code](03-two-pointers/RemoveDuplicates.java) | [Explanation](03-two-pointers/RemoveDuplicates.md) |
 
+## Day 05 — Two-Pointer Array Transformations (2026-12-29)
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 009 | Move Zeroes | Easy | [Code](03-two-pointers/MoveZeroes.java) | [Explanation](03-two-pointers/MoveZeroes.md) |
+| 010 | Squares of a Sorted Array | Easy | [Code](03-two-pointers/SortedSquares.java) | [Explanation](03-two-pointers/SortedSquares.md) |
+
 ## Running a solution
 
 Open a terminal in the corresponding problem folder. Compile the Java file with `javac` and run the class with `java -ea` to enable assertions.
