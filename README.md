@@ -39,6 +39,13 @@ Each solution is intended for review, practice and discussion, with explanations
 | 009 | Move Zeroes | Easy | [Code](03-two-pointers/MoveZeroes.java) | [Explanation](03-two-pointers/MoveZeroes.md) |
 | 010 | Squares of a Sorted Array | Easy | [Code](03-two-pointers/SortedSquares.java) | [Explanation](03-two-pointers/SortedSquares.md) |
 
+## Day 06 — Sliding Windows (2026-12-30)
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 011 | Maximum Sum of a Fixed-Length Subarray | Easy | [Code](04-sliding-window/MaximumWindowSum.java) | [Explanation](04-sliding-window/MaximumWindowSum.md) |
+| 012 | Minimum Length with Sum at Least Target | Medium | [Code](04-sliding-window/MinimumWindowLength.java) | [Explanation](04-sliding-window/MinimumWindowLength.md) |
+
 ## Running a solution
 
 Open a terminal in the corresponding problem folder. Compile the Java file with `javac` and run the class with `java -ea` to enable assertions.
