@@ -46,6 +46,13 @@ Each solution is intended for review, practice and discussion, with explanations
 | 011 | Maximum Sum of a Fixed-Length Subarray | Easy | [Code](04-sliding-window/MaximumWindowSum.java) | [Explanation](04-sliding-window/MaximumWindowSum.md) |
 | 012 | Minimum Length with Sum at Least Target | Medium | [Code](04-sliding-window/MinimumWindowLength.java) | [Explanation](04-sliding-window/MinimumWindowLength.md) |
 
+## Day 07 — Hashing (2026-12-31)
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 013 | Contains Duplicate | Easy | [Code](05-hashing/ContainsDuplicate.java) | [Explanation](05-hashing/ContainsDuplicate.md) |
+| 014 | Pair Sum in an Unsorted Array | Easy | [Code](05-hashing/UnsortedPairSum.java) | [Explanation](05-hashing/UnsortedPairSum.md) |
+
 ## Running a solution
 
 Open a terminal in the corresponding problem folder. Compile the Java file with `javac` and run the class with `java -ea` to enable assertions.
