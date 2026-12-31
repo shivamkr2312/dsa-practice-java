@@ -10,7 +10,7 @@ Given a non-null integer array sorted in nondecreasing order and a target, retur
 
 Keep an inclusive candidate interval [low, high]. Start at 0 and n - 1. Inspect its midpoint. If the value matches, return that index. If the value is smaller than target, ignore the midpoint and everything to its left. Otherwise ignore the midpoint and everything to its right. When low exceeds high, no candidate remains.
 
-The midpoint expression low + (high - low) / 2 avoids adding two potentially large indices. Unlike linear search from Day 02, binary search needs sorted input and discards half the remaining candidates each step.
+The midpoint expression low + (high - low) / 2 avoids adding two potentially large indices. Unlike linear search (Problem 003), binary search needs sorted input and discards half the remaining candidates each step.
 
 ## Dry run
 

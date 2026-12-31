@@ -12,7 +12,7 @@ Example: [8, 3, 1, 5], target = 6 returns [2, 3].
 
 Use a HashMap from each earlier value to its first index. At position i, calculate needed = target - a[i]. If the map has an index for needed, return that index and i. Otherwise record the current value and index. Checking before insertion ensures the same position is never used twice. putIfAbsent keeps the earliest index when a value repeats.
 
-Day 04's opposite-end pointers require sorted data, which this array lacks. Sorting can lose the original indices unless extra information is stored. A nested loop costs O(n²); the hash map finds earlier complements without repeated scans. Long arithmetic avoids int overflow. A target outside the sum range of two int values is rejected before subtraction.
+The opposite-end pointers in Problem 007 require sorted data, which this array lacks. Sorting can lose the original indices unless extra information is stored. A nested loop costs O(n²); the hash map finds earlier complements without repeated scans. Long arithmetic avoids int overflow. A target outside the sum range of two int values is rejected before subtraction.
 
 ## Dry run
 
