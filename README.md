@@ -43,6 +43,13 @@ Each solution is intended for review, practice and discussion, with explanations
 | 013 | Contains Duplicate | Easy | [Code](05-hashing/ContainsDuplicate.java) | [Explanation](05-hashing/ContainsDuplicate.md) |
 | 014 | Pair Sum in an Unsorted Array | Easy | [Code](05-hashing/UnsortedPairSum.java) | [Explanation](05-hashing/UnsortedPairSum.md) |
 
+## Sorting
+
+| No. | Problem | Difficulty | Java code | Notes |
+| --- | --- | --- | --- | --- |
+| 015 | Selection Sort | Easy | [Code](06-sorting/SelectionSort.java) | [Explanation](06-sorting/SelectionSort.md) |
+| 016 | Insertion Sort | Easy | [Code](06-sorting/InsertionSort.java) | [Explanation](06-sorting/InsertionSort.md) |
+
 ## Running a solution
 
 Open a terminal in the corresponding problem folder. Compile the Java file with `javac` and run the class with `java -ea` to enable assertions.
