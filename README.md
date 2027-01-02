@@ -49,6 +49,8 @@ Each solution is intended for review, practice and discussion, with explanations
 | --- | --- | --- | --- | --- |
 | 015 | Selection Sort | Easy | [Code](06-sorting/SelectionSort.java) | [Explanation](06-sorting/SelectionSort.md) |
 | 016 | Insertion Sort | Easy | [Code](06-sorting/InsertionSort.java) | [Explanation](06-sorting/InsertionSort.md) |
+| 017 | Merge Sort | Medium | [Code](06-sorting/MergeSort.java) | [Explanation](06-sorting/MergeSort.md) |
+| 018 | Quick Sort with Three-Way Partitioning | Medium | [Code](06-sorting/QuickSort.java) | [Explanation](06-sorting/QuickSort.md) |
 
 ## Running a solution
 
